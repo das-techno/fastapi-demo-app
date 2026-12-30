@@ -22,7 +22,6 @@ jobs:
       package-manager: uv
       lint-command: "ruff check . && ruff format --check ."
       test-command: "pytest -v"
-      package-manager: uv
       aws-role-arn: ${{ vars.AWS_ECR_PUBLISH_ROLE_ARN }}
       aws-region: ${{ vars.AWS_REGION }}
       aws-account-id: ${{ vars.AWS_ACCOUNT_ID }}
